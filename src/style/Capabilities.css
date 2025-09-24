@@ -1,0 +1,112 @@
+.capabilities-page {
+  font-family: 'Inter', sans-serif;
+  background: #fdfdfd;
+  color: #212529;
+}
+
+/* Hero Section */
+.capabilities-hero {
+background: linear-gradient(135deg, #e0f2fe 0%, #f9fafb 100%);
+    padding: 4rem 2rem;
+}
+.hero-title {
+  background: linear-gradient(90deg, #0d6efd, #66b0ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: 700;
+}
+.hero-subtitle {
+  font-size: 1.25rem;
+}
+
+/* Tabs Navigation */
+.tabs-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  position: relative;
+}
+
+.tab-btn {
+  padding: 0.6rem 1.5rem;
+  border-radius: 50px;
+  border: none;
+  background: transparent;
+  color: #0d6efd;
+  font-weight: 500;
+  cursor: pointer;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.tab-btn::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  bottom: -4px;
+  transform: translateX(-50%) scaleX(0);
+  width: 60%;
+  height: 3px;
+  background-color: #3b82f6;
+  border-radius: 2px;
+  transition: transform 0.3s ease;
+}
+
+.tab-btn.active::after,
+.tab-btn:hover::after {
+  transform: translateX(-50%) scaleX(1);
+}
+
+/* Service Cards */
+.service-card {
+  background: #fff;
+  border-radius: 1rem;
+  padding: 2rem;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.service-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+}
+.service-name {
+  font-weight: 600;
+}
+.service-desc {
+  font-size: 0.95rem;
+}
+.features-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.feature-item {
+  margin-bottom: 0.5rem;
+  font-size: 0.9rem;
+  display: flex;
+  align-items: center;
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .service-card {
+    text-align: center;
+  }
+  .tab-btn {
+    flex: 1 1 auto;
+  }
+}
+/* Learn More Button */
+.service-card .btn-outline-primary {
+  transition: all 0.3s ease, box-shadow 0.4s ease;
+  border: 1.5px solid #0d6efd;
+  color: #0d6efd;
+}
+
+.service-card .btn-outline-primary:hover {
+  background-color: #0d6efd;
+  color: #fff;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(13,110,253,0.35);
+}

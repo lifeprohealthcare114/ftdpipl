@@ -1,0 +1,124 @@
+/* Base Page Styling */
+.product-page {
+  font-family: "Inter", sans-serif;
+  background-color: #f9fafb;
+  color: #1f2937;
+  padding-bottom: 4rem;
+}
+
+/* Section Titles */
+.product-page h2 {
+  font-size: 1.875rem;
+  font-weight: 600;
+  color: #1d4ed8;
+  margin-bottom: 1.5rem;
+}
+
+/* Cards */
+.card {
+  background-color: #fff;
+  border-radius: 1rem;
+  padding: 1.5rem;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+}
+
+.card:hover,
+.hover-shadow:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* Feature Card Icons */
+.card svg,
+.feature-card svg {
+  color: #1d4ed8;
+  min-width: 2rem;
+  min-height: 2rem;
+}
+
+/* Feature Cards */
+.feature-card {
+  background: #fff;
+  border-radius: 1rem;
+  padding: 1.5rem;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.03);
+  transition: all 0.3s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* Components Lists */
+.component-card ul,
+.feature-card ul {
+  margin-top: 0.5rem;
+  padding-left: 1.5rem;
+  color: #334155;
+  font-size: 0.95rem;
+}
+
+/* Why Choose Us List */
+.list-group-item {
+  font-size: 1rem;
+  padding: 0.75rem 1rem;
+  border: none;
+  background-color: #fff;
+  margin-bottom: 0.5rem;
+  border-radius: 0.75rem;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.03);
+}
+
+.list-group-item:hover {
+  background: linear-gradient(90deg, #1d4ed8, #2563eb);
+  color: #fff;
+  transform: translateY(-3px);
+  box-shadow: 0 12px 25px rgba(29, 78, 216, 0.3);
+  transition: all 0.3s ease;
+}
+
+/* Download Button */
+.btn-primary {
+  background: #1d4ed8;
+  color: #fff;
+  font-weight: 500;
+  padding: 0.75rem 1.5rem;
+  display: inline-flex;
+  align-items: center;
+  border-radius: 0.75rem;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  background: #2563eb;
+  box-shadow: 0 10px 20px rgba(29, 78, 216, 0.3);
+  transform: translateY(-3px);
+}
+
+/* Headings */
+.product-page h1,
+.product-page h2,
+.product-page h5 {
+  color: #1d4ed8;
+}
+
+/* Paragraphs */
+.product-page p {
+  color: #475569;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  .product-page h1 {
+    font-size: 2rem;
+  }
+  .product-page h2 {
+    font-size: 1.5rem;
+  }
+  .feature-card,
+  .component-card {
+    padding: 1rem;
+  }
+}

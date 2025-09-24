@@ -1,0 +1,102 @@
+/* Navbar Logo */
+.logo-img {
+  height: 80px;
+  width: auto;
+  transition: transform 0.3s ease, all 0.3s ease;
+}
+.logo-img:hover {
+  transform: scale(1.05);
+}
+.logo-small {
+  height: 60px;
+}
+
+/* Navbar Links */
+.navbar-nav .nav-link {
+  position: relative;
+  padding: 0.5rem 0.7rem;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+.navbar-nav .nav-link:hover {
+  color: #0d6efd;
+  transform: translateY(-2px);
+}
+
+/* Underline Animation */
+.navbar-nav .nav-underline {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 3px;
+  background-color: #0d6efd;
+  border-radius: 2px;
+  transition: width 0.3s ease;
+}
+.navbar-nav .nav-link:hover .nav-underline,
+.navbar-nav .active-page .nav-underline {
+  width: 100%;
+}
+
+/* Active Page Highlight for Links */
+.navbar-nav .active-page {
+  color: #495057 !important;
+}
+
+/* Contact Button */
+.navbar-nav .btn-primary {
+  transition: transform 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease;
+  display: inline-block;
+}
+.navbar-nav .btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(13, 110, 253, 0.3);
+  color: #fff;
+}
+
+/* Contact Button Active */
+.navbar-nav .btn-primary.active-page {
+  background-color: #0b5ed745; /* slightly darker blue */
+  color: #fff;
+  box-shadow: 0 4px 15px rgba(13, 110, 253, 0.3);
+}
+
+/* Sticky Navbar Shadow */
+.navbar.sticky-top {
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* Smooth shadow on scroll */
+.navbar.scrolled {
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Responsive Adjustments */
+
+/* Tablet */
+@media (max-width: 991.98px) {
+  .navbar-nav {
+    text-align: center;
+  }
+  .navbar-nav .nav-item {
+    margin: 0.5rem 0;
+  }
+  .navbar-nav .btn-primary {
+    width: 100%;
+  }
+}
+
+/* Mobile */
+@media (max-width: 575.98px) {
+  .logo-img {
+    height: 60px;
+  }
+  .navbar-nav .nav-link {
+    font-size: 0.95rem;
+    padding: 0.4rem 0;
+  }
+  .navbar-nav .btn-primary {
+    font-size: 0.95rem;
+    padding: 0.5rem 0;
+  }
+}

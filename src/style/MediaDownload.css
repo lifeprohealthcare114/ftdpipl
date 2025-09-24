@@ -1,0 +1,142 @@
+.media-download-page {
+  font-family: "Inter", sans-serif;
+  background: #f9fafb;
+  color: #1f2937;
+}
+
+/* Hero Section */
+.media-hero {
+  background: linear-gradient(135deg, #e0f2fe 0%, #f9fafb 100%);
+  padding: 5rem 2rem;
+  text-align: center;
+}
+.hero-title {
+  font-size: 3rem;
+  font-weight: 800;
+  background: linear-gradient(90deg, #1d4ed8, #3b82f6);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.hero-subtitle {
+  font-size: 1.2rem;
+  color: #475569;
+  margin-top: 1rem;
+}
+
+/* Section Titles */
+.section-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #1d4ed8;
+  margin-bottom: 2rem;
+  position: relative;
+}
+.section-title::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 4px;
+  background: #3b82f6;
+  margin: 0.5rem auto 0;
+  border-radius: 2px;
+}
+
+/* Cards */
+.media-cards, .download-cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: center;
+}
+
+.media-card, .download-card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 2rem 1.5rem;
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.06);
+  flex: 1 1 300px;
+  max-width: 360px;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  transition: transform 0.35s ease, box-shadow 0.35s ease, background 0.35s ease;
+}
+.media-card:hover, .download-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 24px 48px rgba(15, 23, 42, 0.15);
+}
+
+/* Media type badges */
+.media-type {
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 0.3rem 0.6rem;
+  border-radius: 12px;
+  color: #fff;
+  width: fit-content;
+  text-transform: uppercase;
+}
+.media-type.news { background: #1d4ed8; }
+.media-type.press { background: #3b82f6; }
+.media-type.event { background: #10b981; }
+
+.date {
+  font-size: 0.9rem;
+  color: #64748b;
+}
+.description {
+  font-size: 1rem;
+  color: #334155;
+  line-height: 1.6;
+}
+
+/* Brochure Cards */
+.brochure-icon {
+  font-size: 2rem;
+  margin-bottom: 0.8rem;
+}
+.download-card.sharkfin { border-top: 4px solid #1d4ed8; background: linear-gradient(135deg, #e0f2fe, #ffffff); }
+.download-card.adas { border-top: 4px solid #8b5cf6; background: linear-gradient(135deg, #ede9fe, #ffffff); }
+.download-card.wireless { border-top: 4px solid #10b981; background: linear-gradient(135deg, #d1fae5, #ffffff); }
+.download-card.tpms { border-top: 4px solid #f97316; background: linear-gradient(135deg, #ffedd5, #ffffff); }
+.download-card.drone { border-top: 4px solid #06b6d4; background: linear-gradient(135deg, #cffafe, #ffffff); }
+
+/* Buttons */
+.view-btn, .download-btn {
+  margin-top: auto;
+  background: #1d4ed8;
+  color: #fff;
+  font-weight: 600;
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  text-decoration: none;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+.view-btn:hover, .download-btn:hover {
+  background: #3b82f6;
+  transform: translateY(-2px);
+}
+
+/* File type text */
+.file-type {
+  font-size: 0.85rem;
+  color: #475569;
+  margin-bottom: 1rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .media-cards, .download-cards {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .media-cards, .download-cards {
+    flex-direction: column;
+    align-items: center;
+  }
+}
