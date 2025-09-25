@@ -83,6 +83,12 @@ const whyChooseUs = [
       "State-of-the-art testing facilities up to 110 GHz ensuring superior quality and performance.",
     iconClass: "icon-testing",
   },
+  {
+    title: "Global Reach",
+    description:
+      "Access to a global network of suppliers, manufacturers, and distributors.",
+    iconClass: "icon-global",
+  },
 ];
 
 const TargetSector = () => {
@@ -90,7 +96,7 @@ const TargetSector = () => {
     <div className="target-sector-page">
       {/* Hero Section */}
       <section className="sector-hero text-center py-5">
-        <h1 className="hero-title">Our Target Sectors</h1>
+        <h1 className="display-4 fw-bold">Our <span className="text-primary">Target Sectors</span></h1>
         <p className="hero-subtitle">
           Innovative solutions for Automotive, Utility, Drone, Aerospace, and Vehicle Electronics.
         </p>

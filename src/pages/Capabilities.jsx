@@ -73,7 +73,7 @@ const Capabilities = () => {
       {/* Hero Section */}
       <section className="capabilities-hero">
         <div className="container text-center">
-          <h1 className="hero-title display-3 fw-bold mb-3">
+          <h1 className="display-4 fw-bold">
             Our <span className="text-primary">Core Capabilities</span>
           </h1>
           <p className="hero-subtitle lead text-muted">

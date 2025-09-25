@@ -133,7 +133,7 @@ const Home = () => {
       <section id="services" className="services-section py-5">
         <div className="container">
           <div className="row text-center mb-5">
-            <h2 className="section-title display-5 fw-bold">
+            <h2 className="display-5 fw-bold mb-4">
               Our <span className="text-primary">Core Products</span>
             </h2>
             <p className="section-subtitle lead text-muted">

@@ -130,8 +130,8 @@ const Technology = () => {
 <section className="tech-hero">
   <div className="tech-hero-content">
     <h1>
-      <span className="text-dark">Explore Our </span>
-      <span className="text-blue">Technology Expertise</span>
+      <span className="display-5 fw-bold mb-4">Explore Our </span>
+      <span className="text-primary">Technology Expertise</span>
     </h1>
     <p>
       Driving innovation across RF, wireless systems, automotive electronics,

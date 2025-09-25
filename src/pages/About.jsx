@@ -48,7 +48,7 @@ const About = () => {
               <ul className="list-unstyled hero-features">
                 <li><i className="bi bi-geo-alt-fill me-2"></i>Vadodara, Gujarat, India</li>
                 <li><i className="bi bi-calendar3 me-2"></i>Established 2025</li>
-                <li><i className="bi bi-award-fill me-2"></i>ISO 9001:2015 Certified</li>
+                {/* <li><i className="bi bi-award-fill me-2"></i>ISO 9001:2015 Certified</li> */}
               </ul>
             </div>
           </div>
@@ -105,7 +105,7 @@ const About = () => {
       {/* Why Choose Us */}
       <section className="why-choose py-5 bg-light">
         <div className="container text-center">
-          <h2 className="display-4 fw-bold mb-4">Why Choose Futuretech Dynamics?</h2>
+          <h2 className="display-4 fw-bold mb-4">Why Choose <span className="text-primary">Futuretech Dynamics?</span></h2>
           <p className="lead mb-5 text-muted">What sets us apart in RF and automotive technology</p>
           <div className="row g-4">
             {whyChoose.map((item, idx) => (
