@@ -24,8 +24,8 @@ import adasImg from "../assets/products/adas.jpeg";
 import antennaImg from "../assets/products/sharkfin.png";
 import wirelessImg from "../assets/products/wireless.png";
 import tpmsImg from "../assets/products/tpms.png";
-import keylessImg from "../assets/products/keyless.png";
-import carplayImg from "../assets/products/carplay.png";
+// import keylessImg from "../assets/products/keyless.png";
+// import carplayImg from "../assets/products/carplay.png";
 
 // Hero Slider Content
 const heroSlides = [
@@ -46,14 +46,44 @@ const heroSlides = [
   },
 ];
 
-// Product Data
+// Product Data with paths
 const servicesData = [
-  { img: adasImg, title: "ADAS L3 & L4 Systems", description: "Advanced driver assistance with custom RADAR development." },
-  { img: antennaImg, title: "Shark Fin Antennas", description: "Multi-band antennas with AM/FM, GPS, and LTE integration." },
-  { img: wirelessImg, title: "Wireless Charging", description: "Qi-compliant fast wireless charging up to 15W." },
-  { img: tpmsImg, title: "TPMS Solutions", description: "Real-time tire pressure and temperature monitoring." },
-  { img: keylessImg, title: "Keyless Entry", description: "Secure, encrypted keyless entry with passive functionality." },
-  { img: carplayImg, title: "CarPlay / Android Auto", description: "BLE/Wi-Fi modems for seamless wireless integration." },
+  {
+    img: adasImg,
+    title: "ADAS L3 & L4 Systems",
+    description: "Advanced driver assistance with custom RADAR development.",
+    path: "/adas",
+  },
+  {
+    img: antennaImg,
+    title: "Shark Fin Antennas",
+    description: "Multi-band antennas with AM/FM, GPS, and LTE integration.",
+    path: "/sharkfin",
+  },
+  {
+    img: wirelessImg,
+    title: "Wireless Charging & CarPlay",
+    description: "Qi-compliant fast wireless charging up to 15W.BLE/Wi-Fi modems for seamless wireless integration.",
+    path: "/wireless",
+  },
+  {
+    img: tpmsImg,
+    title: "TPMS Solutions & Keyless Entry",
+    description: "Real-time tire pressure and temperature monitoring.Secure, encrypted keyless entry with passive functionality.",
+    path: "/tpmskeyless",
+  },
+  // {
+  //   img: keylessImg,
+  //   title: "Keyless Entry",
+  //   description: "Secure, encrypted keyless entry with passive functionality.",
+  //   path: "/keyless",
+  // },
+  // {
+  //   img: carplayImg,
+  //   title: "CarPlay / Android Auto",
+  //   description: "BLE/Wi-Fi modems for seamless wireless integration.",
+  //   path: "/carplay",
+  // },
 ];
 
 const Home = () => {
@@ -82,10 +112,16 @@ const Home = () => {
                   <h1 className="display-4 fw-bold mb-3">{slide.title}</h1>
                   <p className="lead mb-4">{slide.subtitle}</p>
                   <div className="d-flex flex-column flex-md-row gap-3 justify-content-center">
-                    <a href="#about" className="btn btn-outline-light btn-lg rounded-pill px-4 py-2">
+                    <a
+                      href="#about"
+                      className="btn btn-outline-light btn-lg rounded-pill px-4 py-2"
+                    >
                       Learn More
                     </a>
-                    <a href="#services" className="btn btn-primary btn-lg rounded-pill px-4 py-2">
+                    <a
+                      href="#services"
+                      className="btn btn-primary btn-lg rounded-pill px-4 py-2"
+                    >
                       Explore Products
                     </a>
                   </div>
@@ -118,12 +154,20 @@ const Home = () => {
                 <li className="mb-2">✔️ Testing capability up to 110 GHz</li>
                 <li className="mb-2">✔️ Trusted by global automotive leaders</li>
               </ul>
-              <Link to="/about" className="btn btn-primary btn-lg rounded-pill px-4 py-3">
+              <Link
+                to="/about"
+                className="btn btn-primary btn-lg rounded-pill px-4 py-3"
+              >
                 Learn More About Us
               </Link>
             </div>
             <div className="col-lg-6 mb-4 mb-lg-0" data-aos="fade-right">
-              <img src={companyImg} alt="Futuretech Dynamics" className="img-fluid rounded shadow" loading="lazy"/>
+              <img
+                src={companyImg}
+                alt="Futuretech Dynamics"
+                className="img-fluid rounded shadow"
+                loading="lazy"
+              />
             </div>
           </div>
         </div>
@@ -143,12 +187,26 @@ const Home = () => {
 
           <div className="row g-4">
             {servicesData.map((service, idx) => (
-              <div className="col-12 col-md-6 col-lg-4" key={idx} data-aos="zoom-in">
+              <div
+                className="col-12 col-md-6 col-lg-4"
+                key={idx}
+                data-aos="zoom-in"
+              >
                 <div className="service-card h-100 p-4 text-center bg-white shadow rounded-4">
-                  <img src={service.img} alt={service.title} className="service-img rounded mb-4" loading="lazy"/>
+                  <img
+                    src={service.img}
+                    alt={service.title}
+                    className="service-img rounded mb-4"
+                    loading="lazy"
+                  />
                   <h4 className="service-title mb-3">{service.title}</h4>
-                  <p className="service-description text-muted">{service.description}</p>
-                  <Link to="/services" className="btn btn-outline-primary btn-sm mt-3 rounded-pill">
+                  <p className="service-description text-muted">
+                    {service.description}
+                  </p>
+                  <Link
+                    to={service.path}
+                    className="btn btn-outline-primary btn-sm mt-3 rounded-pill"
+                  >
                     Learn More
                   </Link>
                 </div>
@@ -167,9 +225,13 @@ const Home = () => {
           <div className="cta-underline"></div>
           <p className="lead text-muted mx-auto mb-4">
             Partner with Futuretech Dynamics to shape innovative solutions in
-            automotive electronics, wireless connectivity, and intelligent systems.
+            automotive electronics, wireless connectivity, and intelligent
+            systems.
           </p>
-          <Link to="/contact" className="btn btn-primary btn-lg rounded-pill px-5 py-3">
+          <Link
+            to="/contact"
+            className="btn btn-primary btn-lg rounded-pill px-5 py-3"
+          >
             Contact Us
           </Link>
         </div>
